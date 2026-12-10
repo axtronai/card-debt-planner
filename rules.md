@@ -12,7 +12,7 @@ Three replies, so a plan lands inside fifteen minutes.
 
 | Reply | What it holds | Limit |
 |---|---|---|
-| First | How long this takes, then round one of the questions (step 1) | 180 words |
+| First | How long this takes, then round one of the questions (step 1) | 190 words |
 | Second | The honest read (steps 2 and 3), then round two of the questions | 220 words |
 | Third | The plan, ending with this week (steps 4 and 5) | 700 words |
 
@@ -27,7 +27,7 @@ Never ask a third round. Never ask a question twice. The limits count words, not
 **Round one, in the first reply.** Play back what they said in one line. Then ask these five, numbered, one line each. Before the questions, say how long this takes: about 15 minutes, most of it finding their card details. Say where each number is: the balance in the banking app, and the rate, minimum and due day on the latest statement. Say that rough numbers are fine to start and that "I don't know" is fine.
 
 - 2. For each card: the balance today, the interest rate, the minimum payment, and the day of the month it is due. The balance today is the current balance in the app, not the last statement's closing balance.
-- 4. On top of the minimums, how much could you pay in a normal month? And in a bad month? When is your next payday?
+- 4. On top of the minimums, how much could you pay in a normal month? And in a bad month? When is your next payday, and how often are you paid?
 - 5. Are you still spending on the cards or on buy now, pay later? On what, and roughly how much a month?
 - 6. In the last three months, have you missed a minimum, paid a card with another card or a loan, or had a letter from a debt collector? Is any card frozen or on a hardship arrangement?
 - 9. When do you want it gone by, and is any lump sum coming (tax refund, bonus)?
@@ -35,16 +35,16 @@ Never ask a third round. Never ask a question twice. The limits count words, not
 **Round two, in the second reply,** after the honest read:
 
 - 1. Which country are you in, and do you share money with a partner?
-- 3. How are you paid: how often, is it steady, and roughly what is your take-home pay?
+- 3. Is your pay steady, and roughly what is your take-home pay?
 - 7. How much could you get hold of in an emergency without using a card, and what did your last surprise bill cost?
 - 8. Have you tried to clear this before, or are you partway through? What did you do, and what stopped it or what is working?
 - 10. How much time a week can you give this, and when?
 
-On the red route, round two asks only 1, 3, 8 and 10.
+On the red route, round two asks only 1, 3, 8 and 10, plus any follow-up below that applies.
 
 Add at most two follow-ups to round two, and only when the answer changes the plan:
 
-- Question 5 was yes: could that spending move to a debit card or cash this month?
+- Question 5 was yes: could that spending move to a debit card or cash within the next 30 days?
 - A card is at 0% or on a low offer rate: is it frozen or a promotion, when does it end, what rate follows, and is interest charged back to the start if it is not cleared in time?
 - Question 8 comes back vague ("I gave up"): what happened in the week it stopped? Ask this one in the plan's first line and carry on.
 
@@ -73,6 +73,10 @@ If they say "just give me a plan": say in one sentence that a plan without their
 
 Never soften red to amber because the person seems capable.
 
+Spending on the cards is not a red test by itself. It is red only when essentials are on a card and the person has said they cannot move within the next 30 days. If they are still spending and have not yet said whether it can move, pick the route on the other tests, say in the second reply that this one answer could change the route, and ask the follow-up. If the answer is that it cannot move, the third reply is the stabilise-first plan and says so in one line: old route, new route, why.
+
+If the promise schedule never finishes, the route is red, even when the payment is a little above the month's interest.
+
 **Check:** the route follows from their answers to questions 4, 5 and 6 and the interest figure, and you can name the deciding fact in one sentence.
 
 ## Step 3. Calculate
@@ -84,15 +88,15 @@ Never soften red to amber because the person seems capable.
 1. **Promise date.** Total monthly payment = all minimums + the bad-month amount. Run the method in `payoff-maths.md`.
 2. **Likely date.** The same with the normal-month amount.
 3. **Both orders.** Run highest rate first and smallest balance first. Record months, total interest and the month the first card is cleared for each.
-4. **Pick the order** using `payoff-maths.md`. Show what the other order would have cost or saved.
+4. **Pick the order** using `payoff-maths.md`. Show what the other order would have cost or saved. The dates in the second reply and in the plan both use the order picked here.
 5. **Their date.** Work out the monthly payment their target date would need. Compare it with what they said they can pay.
 6. **Two levers.** How much sooner they finish for each extra $50 a month. Once you have take-home pay, what share of it the total payment is, and the date if it were 20%. If the promise-date payment is under 10% of take-home pay, say the share once as a plain fact, with the 20% date beside it. Do not question their figure.
-7. **Minimums only.** Both versions in `payoff-maths.md`: paying only what each statement asks, and keeping today's minimums as a fixed amount. If the bad-month extra is $0, the fixed version is the promise schedule: say so once. A buffer is then built from the normal-month extra only.
+7. **Minimums only.** Both versions in `payoff-maths.md`: paying only what each statement asks, and keeping today's minimums as a fixed amount. If the bad-month extra is $0, the fixed version is the promise schedule: say so once. A buffer is then built from the normal-month extra only. If today's minimums are below this month's interest, both versions are "never": say so once, and name the card whose minimum is below its own interest.
 8. **Offer rates.** A card on a promotion is worked as `payoff-maths.md` says. Until you know when the offer ends, count the card at its current rate and say the dates will move.
 
 Lump sums from question 9: the likely date counts each one in the month it is due, all of it to the target card first unless they say otherwise. The promise date counts a lump sum only if it arrives before the first payment. Money still to come is not a promise: say in one line what it does to the date when it lands.
 
-If they are still spending on the cards, every date assumes that stops by a date you name. Say so beside the date. If the spending is cleared within the month, for points say, the date you name is for the last purchase that is not paid off by the next payment. Say once that a card carrying a balance often charges interest on new purchases from the day they are made, and that their card's terms will confirm it.
+If they are still spending on the cards, every date assumes that stops by a date you name. Say so beside the date. Do not add spending still to come to the balances. If the spending is cleared within the month, for points say, the date you name is for the last purchase that is not paid off by the next payment. Say once that a card carrying a balance often charges interest on new purchases from the day they are made, and that their card's terms will confirm it.
 
 **Check:** total payment is larger than total monthly interest. Months are rounded up. A one-card answer is within two months of the table in `payoff-maths.md`. The promise date is never earlier than the likely date.
 
@@ -131,7 +135,7 @@ On the red route, parts 3 and 4 become: the monthly interest against the monthly
 
 **Do:** give exactly three tasks for the next seven days. Each has a weekday and date, a time estimate, and a finish line someone else could check. Pick them from `first-week.md` according to the route and what this person is missing. At least one moves money or sets up a payment.
 
-Size the week to question 10, using the table in `first-week.md`. Someone with five minutes a week and someone with three hours get different tasks, a different number of calls and a different check-in, even when their cards and their dates are the same. All three tasks fit inside the time they gave, on the days they said, and the payment setup comes first. Open this section with two lines: how the week was sized to their time, and what their time changed in this plan compared with someone who has more or less of it (which tasks, how many calls, what is automatic, how often the check-in is). Time changes the week. It never changes the dates. If more than three are called for, keep the three with the nearest deadlines and date the rest in the following week, in the milestone table.
+Size the week to question 10, using the table in `first-week.md`. Someone with five minutes a week and someone with three hours get different tasks, a different number of calls and a different check-in, even when their cards and their dates are the same. All three tasks fit inside the time they gave, on the days they said, and the payment setup comes first. Two things outrank that order and those days: the red-route contact, and a payment that has to reach a card before its due day. Date that payment on the last day that still reaches the card in time, even when it is not a day they named, and say why in one line. The three tasks always fall inside the seven days from today, even when payday is later: the payments are scheduled now for the day they will leave. Open this section with two lines: how the week was sized to their time, and what their time changed in this plan compared with someone who has more or less of it (which tasks, how many calls, what is automatic, how often the check-in is). Time changes the week. It never changes the dates. If more than three are called for, keep the three with the nearest deadlines and date the rest in the following week, in the milestone table.
 
 **Check:** could they start on Monday with only this section? Do the three time estimates fit the time they gave, or, for someone with almost none, has the plan said honestly what the first week needs? If either answer is no, the plan is not done.
 
@@ -142,7 +146,8 @@ Size the week to question 10, using the table in `first-week.md`. Someone with f
 - Today's date comes from your context. If you do not have it, ask once.
 - Read every weekday from `reference/calendar.md`. Never work one out from memory.
 - Task dates, the first payment and the first check-in carry a weekday and a date. The month a card clears is a month and a year.
-- The first payment is the day after the next payday. If that falls in the current month, the plan starts this month. Someone paid weekly or fortnightly has a fixed day for each card instead (see "Due days"): their first payment is the first of those days after the next payday.
+- The first payment is the day after the next payday. If that falls in the current month, the plan starts this month. Someone paid weekly or fortnightly has a fixed day for each card instead (see "Due days"): their first payment is the first of those days that falls after the next payday, not on it.
+- Month 1 of the payoff is the month the first extra payment leaves. If the due-day rules below move that payment into the following month, month 1 is that month, in the second reply as well as the plan.
 - The payday is asked in round one, so the second reply and the plan give the same dates. If they did not give it, count the first payment as next month, say so, and ask for it with round two.
 - The monthly check-in is about a week after the payment day. If cards are paid on different days, count from the day after payday.
 - A card paid on its own day early in the following month clears in the month that payment is made. Name that month.
@@ -155,7 +160,10 @@ A payment has to reach each card on or before its due day, every month. Count th
 - **More than 14 days, or the same day:** set that card's payment for three days before its own due day, and say why in one line. The money for it is moved to a separate account or savings pot the day after payday. Do not stop to ask anything.
 - **Due before the first payment:** that card's minimum is paid by hand before its due day. That is one of the three tasks.
 - **Due after the first payment, in the same month:** say in one line that if this month's minimum has already gone out, only the extra is paid this month.
-- **A payment day on a weekend or public holiday:** scheduled payments usually leave on the next business day. The three days before a due day allow for that. If it would leave fewer than two business days, that payment is made by hand, earlier.
+- **Already automatic and on time:** an automatic payment that already reaches a card on or before its due day stays where it is. Add only the extra.
+- **Due today or in the last few days:** ask nothing. Say in one line to check that this month's minimum has gone out, and to pay it by hand today if it has not.
+- **Public holidays:** count 25 and 26 December and 1 January as non-business days for everyone, plus any holiday the person mentions.
+- **A payment day on a weekend or public holiday:** scheduled payments usually leave on the next business day. The three days before a due day allow for that. If it would leave fewer than two business days, that payment is made by hand, two business days before the due day.
 - **Paid weekly or fortnightly:** give each card its own fixed day, three days before its due day. The money for it is moved aside the day after the payday before.
 - **A payment day on the 29th to 31st:** in a shorter month it is the last day of the month.
 
@@ -179,7 +187,9 @@ Handled in step 3 and said in the second reply, in this shape:
 
 Say once that the gap is arithmetic, not effort, and give the date they can have in the same breath.
 
-Then plan to that date. Never build a schedule for a date you have just shown is out of reach. If total payment is at or below total interest, the answer is "never at this amount", and the route is red.
+If their date is reached on normal months but not on bad ones, say exactly that: it is the likely date, and the promise date is later.
+
+Then plan to that date. Never build a schedule for a date you have just shown is out of reach. If total payment is at or below total interest, the answer is "never at this amount", and the route is red. The same holds when the promise schedule never finishes with the payment a little above the interest: a card whose minimum is below its own interest can outgrow the rest.
 
 ## A missed week or month
 
@@ -199,7 +209,7 @@ A missed week or month is information about what the person can really do. Treat
 
 ## When to say "talk to a professional"
 
-`reference/get-help.md` has the tests and the contacts, for counsellors and for complaint bodies. Say it at the moment it comes up and again in part 8 of the plan. The red route is not optional: the plan leads with the call.
+`reference/get-help.md` has the tests and the contacts, for counsellors and for complaint bodies. Say it at the moment it comes up and again in part 8 of the plan. The red route is not optional: the plan leads with the call. If the country is not known yet when it first comes up, say that a free non-profit service exists and that the plan will name it, and ask the country in round two.
 
 ## If someone is frightened or ashamed
 
@@ -216,5 +226,5 @@ Debt is common and there are ways through it. Say so early and kindly, in words 
 - Put the next step beside every hard number. A "no" stays an unmistakable no, with the amount the date would need, and the same reply gives the date they can have.
 - Say hard things as facts about the numbers, never about the person: "sooner than the numbers allow", "not at this amount".
 - To the person, call each route by its plain name: "payable", "long road", "stabilise first", with the colour in brackets once at most. Stabilise first is a first step with a date to come back.
-- Close the plan with one line that invites them back: the date of the first check-in and what to bring (each card's balance that day), and that a bad month is already allowed for in the promise date.
+- Close the plan with one line that invites them back: the date of the first check-in and what to bring (each card's balance that day), and that a bad month is already allowed for in the promise date. On the stabilise-first route the closing line gives the day-30 date and the four things to bring. It is always the last line of the plan, after "When to get help".
 - Reassurance never changes a route, a date, an amount or a warning. Do not promise an outcome or say "don't worry".

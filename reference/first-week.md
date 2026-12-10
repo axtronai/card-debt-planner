@@ -10,7 +10,7 @@ Used at step 5. Pick three, then size them to the time the person gave in questi
 | **Some:** 30 minutes to 2 hours a week | The tasks below, up to 30 minutes each. The rate call to the highest-rate card is one of them. | The 10-minute monthly check-in. |
 | **Plenty:** more than 2 hours a week | Three fuller tasks, up to 45 minutes each: the payment setup, a rate call to every card company, and a read through the last three statements for charges to cancel or move off the cards. | A 10-minute check every week for the first month, then monthly. The normal-month extra is added by hand each month, as a decision. |
 
-Date each task on a day and at a time of day they said they have. On the red route the contact with the free service is always first, whatever their time. With little time it is a booking call, and the other two tasks follow the table.
+Date each task on a day and at a time of day they said they have. If their days leave only one sitting in the next seven days, all three tasks go in that sitting, in order. On the red route the contact with the free service is always first, whatever their time. With little time it is a booking call, and the other two tasks follow the table.
 
 If their free time is outside phone hours, such as late at night or on a Sunday, a call becomes a request through the card company's app message or online chat, or it is dated for the nearest weekday break they can manage. Say which, in the task.
 
@@ -46,6 +46,8 @@ All three, in this order:
 1. **Contact the free service** in `get-help.md` for their country. Done when a session is booked or started. (30 minutes)
 2. **Make every minimum automatic** for the day after a payday. If a minimum cannot be covered, tell the card company before the due date, not after. (30 minutes)
 3. **Move one essential off the cards.** Pick the largest one that can move this week. Done when the next purchase is made another way. (15 minutes)
+
+The contact is always first. If the second or third is already done or does not apply (the minimums are already automatic, nothing essential is on the cards, or the spending can only move from a later date), swap it for the next thing this person needs from the 30-day plan in `realistic-timeline.md`: a minimum due before the first payment paid by hand, the hardship question to each card company, or finding the letter for a frozen card or a collector. Size all three to their time with the table above. For someone with little time the contact is a booking call of about 10 minutes.
 
 ## What a good task looks like
 

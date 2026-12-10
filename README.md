@@ -49,7 +49,7 @@ One job per file. `rules.md` is the only file that says what to do, and it names
 | `reference/first-week.md` | The first week that works |
 | `reference/get-help.md` | When to stop planning and call someone, who to call, and where to complain |
 | `reference/calendar.md` | Every Monday to December 2028, so no weekday is guessed |
-| `tests/` | Twenty-two test runs, what they showed and what changed. The full transcripts are in `transcripts.zip`, zipped so they never load into a project. Not for upload. |
+| `tests/` | Twenty-two test runs, then a batch of 100 scripted runs and 22 re-runs, what they showed and what changed. The full transcripts are in `transcripts.zip` and `runs-100.zip`, zipped so they never load into a project. Not for upload. |
 
 | Step in `rules.md` | Opens |
 |---|---|
@@ -70,6 +70,6 @@ General planning help, not financial advice. It does not recommend lenders or pr
 ## Sources
 
 - "Can Small Victories Help Win the War? Evidence from Consumer Debt Management", Journal of Marketing Research, 2012. [University summary](https://www.kellogg.northwestern.edu/news/blog/2012/08/07/the-snowball-approach-to-debt/)
-- Help lines: [NFCC](https://www.nfcc.org/) (US), [National Debt Helpline](https://ndh.org.au/) (Australia), [StepChange](https://www.stepchange.org/) and [gov.uk debt advice](https://www.gov.uk/debt-advice) (UK). Checked December 2026.
+- Help lines: [NFCC](https://www.nfcc.org/) (US), [National Debt Helpline](https://ndh.org.au/) (Australia), [StepChange](https://www.stepchange.org/) and [gov.uk debt advice](https://www.gov.uk/debt-advice) (UK), [MoneyTalks](https://www.moneytalks.co.nz/) (New Zealand), [Credit Counselling Canada](https://creditcounsellingcanada.ca/) (Canada). Checked December 2026.
 - Complaint bodies: [AFCA](https://www.afca.org.au/) (Australia), [Financial Ombudsman Service](https://www.financial-ombudsman.org.uk/) (UK), [CFPB](https://www.consumerfinance.gov/complaint/) (US). Checked December 2026.
 - Folder design follows the Interpretable Context Methodology, [arXiv:2603.16021](https://arxiv.org/abs/2603.16021).

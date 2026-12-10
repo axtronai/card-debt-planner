@@ -37,7 +37,7 @@ def payoff(cards, total, order):
         for c in cs:
             on_offer = "promo_end" in c and month <= c["promo_end"]
             c["rate"] = c["apr"] if on_offer or "promo_end" not in c else c["apr_after"]
-            c["first"] = on_offer and c.get("deferred", False)
+            c["first"] = c.get("deferred", False)  # a charged-back offer card stays the target until it is cleared
             if c["bal"] > 0:
                 i = c["bal"] * c["rate"] / 12
                 c["bal"] += i
@@ -50,11 +50,12 @@ def payoff(cards, total, order):
                 left -= p
         live = [c for c in cs if c["bal"] > 0.005]
         # frozen cards go last: they get extra only once every other card is cleared
-        # a deferred-interest offer goes first until its end month
+        # a deferred-interest offer goes first until it is cleared
         if order == "avalanche":
             live.sort(key=lambda c: (c.get("frozen", False), not c["first"], -c["rate"]))
         else:
-            live.sort(key=lambda c: (c.get("frozen", False), not c["first"], c["bal"]))
+            # a 0% card waits while another card is charging interest
+            live.sort(key=lambda c: (c.get("frozen", False), not c["first"], c["rate"] == 0, c["bal"]))
         for c in live:
             p = min(left, c["bal"])
             c["bal"] -= p
@@ -155,6 +156,8 @@ def statement_minimums(cards):
     return months, round(interest)
 ```
 
+If either function returns nothing (`None`), that version never clears: say "never".
+
 Say it like this: "Paying only what each statement asks: about 25 years and about $14,500 in interest. Keeping today's $170 every month instead: 71 months and about $5,600." If either one never clears, say "never" for that one.
 
 Without code, give the fixed version only, and say the statement version is longer without putting a number on it.
@@ -209,9 +212,13 @@ So the planner always runs both and shows the difference in money and months. No
 
 Start with smallest balance first. It matches the research above.
 
+A card at 0% on an offer that is not charged back is not the smallest-first target while another card is charging interest. It gets its minimum until the others are cleared or its offer ends.
+
+Ties: when two cards have the same balance, the higher rate goes first. When two have the same rate, the smaller balance goes first. The same on both: the order the person gave them.
+
 Switch to highest rate first if any of these is true:
 
-- Smallest first costs more than 5% of the total debt in extra interest, or takes more than three months longer.
+- Smallest first costs more than 5% of the total debt in extra interest, or takes more than three months longer. Run this test on the promise schedule. If the bad-month extra is $0, the two orders give the same promise schedule, so run all three tests on the likely schedule instead.
 - The person says they want the cheapest route and have not quit a plan before.
 - On the promise schedule, smallest first does not clear its first card at least six months sooner than highest rate first would. Then there is no early win to buy.
 

@@ -13,7 +13,8 @@ Any one of these:
 - Missed a minimum payment in the last three months
 - Paid a card with another card, a cash advance or a short-term loan
 - A letter or call from a debt collector, or any court paper
-- Essentials (rent, food, power, transport) are going on a card and cannot move off it this month
+- Essentials (rent, food, power, transport) are going on a card and the person has said they cannot move off it within the next 30 days. Spending that can move within 30 days is not a red test: the plan names the date it stops.
+- The promise schedule never finishes
 - Minimums plus the bad-month amount do not cover the month's interest
 - In a bad month they cannot cover every minimum
 

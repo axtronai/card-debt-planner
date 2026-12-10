@@ -1,6 +1,6 @@
 # Test log
 
-How this folder was tested, with the misses left in. Twenty-two runs in six batches, and one check by calculation. Full replies are in `transcripts.zip`. Unzip it to read them; it is zipped so the transcripts never load into a Claude project.
+How this folder was tested, with the misses left in. Twenty-two runs in six batches, one check by calculation, and a later batch of 100 scripted runs with 22 re-runs. Full replies are in `transcripts.zip`. Unzip it to read them; it is zipped so the transcripts never load into a Claude project.
 
 ## How the runs were done
 
@@ -326,9 +326,50 @@ The person: three cards, $12,450 in total. One on a 0% offer to June 2027, not c
 | Paying only what each statement asks came out at 690 months, about 57 years. The method was followed, but the file said "often twenty years or more" and nothing said a figure that large was expected. | The file says when the figure runs past fifty years and why. A result over 40 years is said as "more than 40 years", with the interest figure. | `payoff-maths.md` | No |
 | "The first payment is the day after the next payday" gave Thursday 17 December. The fortnightly rule gave each card its own day, the first on Friday 18 December. | For weekly or fortnightly pay, the first payment is the first card day after the next payday. | `rules.md` | No |
 
+## Twelfth change: 100 scripted runs, then 22 re-runs
+
+Thu 10 Dec 2026. These are not counted in the twenty-two above.
+
+**How they were run.** A script made 100 people: one to four cards, 0% offers with and without interest charged back, frozen cards, two cards with the same name, weekly to monthly pay, five countries, every time level, all the stabilise-first triggers, long-road cases, "just give me a plan", missing, rough and swapped numbers, out-of-scope questions, shame, distress, a missed week and a missed month. Each had an expected route and expected dates worked out with the code in `payoff-maths.md`. Twenty agents (Claude Sonnet) each played the planner for five people, reading only this folder, with code. A second script checked every run for route, interest, dates within a month, word limits, weekdays, three tasks inside seven days, the helpline and the closing line. The scripts, the people and every reply are in `runs-100.zip`.
+
+**Limits.** Agents reading files are not a claude.ai project. Each agent ran five people in one session, so the runs were not fully fresh, and several agents reported reading the next message before they had finished trimming a reply. The agents shared a scratch folder and a few had to rebuild their files. The fixes went in while the last fourteen runs were finishing, so those may have read a mix of old and new text. The expected dates use a simple month count, so a difference of a month is not a miss.
+
+**First pass: 65 of 100 clean.** Of the 35 flagged, about 12 were the checker's own noise (a first reply that goes straight to the honest read, and task lists that included later milestones). The rest:
+
+| What we saw | Runs | What changed | Where | Re-run? |
+|---|---|---|---|---|
+| Groceries or petrol on a card made some runs stabilise-first and others payable, with the same answers. The test said "cannot move this month" and the planner had to pick a route before it had asked. | 10 | Spending is a red test only when the person has said it cannot move within 30 days. Until then the route comes from the other tests, the second reply says one answer could change it, and the plan re-routes openly if it does. | `rules.md`, `realistic-timeline.md` | Yes, 9 of 9 now agree |
+| A payment a little above the interest that never clears was called long road with "no promise date". | 2 | A promise schedule that never finishes is stabilise-first. | `rules.md`, `realistic-timeline.md` | Yes, both now stabilise-first |
+| Pay frequency was asked in round two, but it sets the first payment, so dates moved a month between the second reply and the plan. | about 12 | Round one asks how often they are paid. The first reply's limit is 190 words. Month 1 is the month the first extra payment leaves. | `rules.md`, `examples.md` | Yes, in part |
+| No helpline could be named for Canada or New Zealand. | 9 | Both added, checked against the services' own sites. | `get-help.md`, `README.md` | Yes, both named |
+| Stabilise-first plans ended on "When to get help" with no line inviting the person back. | 15 | The closing line is always last, and on this route gives the day-30 date and what to bring. | `rules.md` | Yes, 5 of 5 |
+| The three stabilise-first tasks did not fit people whose minimums were already automatic or who had nothing essential on a card. | about 10 | A swap rule: the next thing that person needs from the 30-day plan. | `first-week.md` | Yes |
+| Tasks dated past the seven days when payday was late or the person had one free slot a week. | 4 | The three tasks always fall inside seven days. One sitting holds all three. A payment that must reach a card before its due day outranks the days they named. | `rules.md`, `first-week.md` | Yes |
+| Two cards tied on balance or on rate had no rule. The order tests did not say which schedule to use, or what to do with a $0 bad month. | about 12 | Tie-breaks, the promise schedule for the tests, and the likely schedule when the bad-month extra is $0. | `payoff-maths.md` | No |
+| On a charged-back offer the text said "target until cleared" and the code said "until the offer ends". | 2 | The code now follows the text. | `payoff-maths.md` | Yes, once |
+| The smallest card was on a 0% offer, so smallest-first sent the extra to a card charging nothing. | 3 | A 0% card that is not charged back waits while another card is charging interest, in the text and the code. | `payoff-maths.md` | No |
+| Christmas Day, Boxing Day and New Year's Day fell on payment days and nothing counted them. A minimum due today or yesterday had no rule. Automatic payments that already worked were being moved. "By hand, earlier" did not say how much earlier. | about 15 | Four lines under "Due days". | `rules.md` | No |
+| Today's minimums below today's interest, or a function returning nothing, had no wording. | 6 | Say "never", and name the card. | `rules.md`, `payoff-maths.md` | No |
+| The crisis lines came from the model's own knowledge. | 1 | The numbers are in the folder. | `get-help.md` | No |
+| A date reached on normal months but not bad ones had no wording. Reply two could not name a helpline before the country was known. | 3 | One line each. | `rules.md` | No |
+
+**Second pass: 22 re-runs on the changed text, 16 clean.** Two first replies ran to 203 words with the longer payday question; the question was then shortened and the limit set at 190. Four runs gave dates two to six months later than the simple count: two from the month-1 and fixed-day rules for fortnightly pay, one from the charged-back card staying the target, one from a 0% card as the smallest-first target. The last was fixed afterwards. The others follow the rules as written and are not checked by hand.
+
+**Not re-run:** every change marked "No", and the three edits made after the second pass (the 190-word limit, the 0% target rule, "two business days before").
+
+**Still open, seen and not changed:**
+
+- The by-hand rule and the fixed-day rule can leave a person paying January's minimums out of December's pay. Nothing sizes the pot transfers for weekly pay.
+- A buffer still moves the dates between the second reply and the plan, because savings are asked in round two.
+- The little-time week says "10 minutes or less" in one line and "about 20 minutes once" in another. Plans came out at 20 to 25 minutes.
+- On the stabilise-first route nothing says where the extra goes during the 30 days, or whether the savings line applies.
+- The 20%-of-pay comparison is odd when the person already pays more than that, or when 20% is below the minimums.
+- The second reply's 220 words and the plan's 700 are tight for four cards with an offer rate.
+- In the one distress run the planner stopped, gave crisis lines, and returned to the plan when the person sent their round-two answers.
+
 ## What this does not prove
 
-- Twenty-two runs, one model, two days.
+- Twenty-two runs, one model, two days, plus the 122 scripted runs above on a second model.
 - The small fixes made after the fourth and fifth batches were not re-run. Fixes from earlier batches were covered only as far as probes 17 and 18 touched them.
 - Agents reading files are not a claude.ai project. Probes 17 and 18 were told not to run code, which is closer to it, but nobody has yet run the folder inside a real project.
 - The planner's maths was done with code in every run. The hand method in `reference/payoff-maths.md` was not exercised.
