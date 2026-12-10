@@ -12,6 +12,8 @@ Used at step 5. Pick three, then size them to the time the person gave in questi
 
 Date each task on a day and at a time of day they said they have. On the red route the contact with the free service is always first, whatever their time. With little time it is a booking call, and the other two tasks follow the table.
 
+If their free time is outside phone hours, such as late at night or on a Sunday, a call becomes a request through the card company's app message or online chat, or it is dated for the nearest weekday break they can manage. Say which, in the task.
+
 If a task that matters does not fit their time, it does not disappear. It gets a date in a later week, in the milestone table.
 
 If they have less than the little-time week needs, do not shrink the estimates to fit. Say plainly that this first week needs about 20 minutes once, and that after it the plan runs on about five minutes a month.

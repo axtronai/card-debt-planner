@@ -283,6 +283,19 @@ Replies were 140, 213 and 698 words, and 145, 218 and 689, counting list numbers
 
 Still open after these runs: a card paid on the 2nd is a calendar month behind the month the method names; no rule for a rate call when the person is only free outside phone hours; no rule for a payment day on a weekend or public holiday; whether this month's minimum has already gone out; and both plans had to cut the rate-call outline and other lines to stay inside 700 words.
 
+## Ninth change: the gaps left open by the sixth batch
+
+Thu 10 Dec 2026. No planner was re-run after these changes.
+
+| Gap | What changed | Where | Re-run? |
+|---|---|---|---|
+| A card paid on the 2nd is a calendar month behind the month the method names. | It clears in the month the payment is made, and the plan names that month. | `rules.md` | No |
+| A rate call when the person is only free outside phone hours. | The call becomes an app message or online chat, or is dated for a weekday break. | `first-week.md` | No |
+| A payment day on a weekend or public holiday. | Payments usually leave on the next business day and the three-day margin allows for it. Fewer than two business days means paying by hand, earlier. | `rules.md` | No |
+| Whether this month's minimum has already gone out. | One line in the plan: if it has, only the extra is paid this month. | `rules.md` | No |
+| Plans cut the rate-call outline to fit 700 words, and a first reply was over 140 counting list numbers. | List numbers do not count. A long plan shortens "What moves the date" and "Designed out" first, and never cuts a date, an amount, the rate-call questions or a task. | `rules.md` | No |
+| The check-in day when cards are paid on different days. | Count from the day after payday. | `rules.md` | No |
+
 ## What this does not prove
 
 - Twenty-two runs, one model, two days.

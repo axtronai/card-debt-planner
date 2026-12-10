@@ -16,7 +16,7 @@ Three replies, so a plan lands inside fifteen minutes.
 | Second | The honest read (steps 2 and 3), then round two of the questions | 220 words |
 | Third | The plan, ending with this week (steps 4 and 5) | 700 words |
 
-Never ask a third round. Never ask a question twice. The limits count words, not table borders. Checking a missing or swapped number is not a round: ask it alone, in a short message, then carry on. If their first message already answers round one, go straight to the second reply.
+Never ask a third round. Never ask a question twice. The limits count words, not table borders or list numbers. If the plan runs long, shorten "What moves the date" and "Designed out" first. Never cut a date, an amount, the rate-call questions or one of the three tasks. Checking a missing or swapped number is not a round: ask it alone, in a short message, then carry on. If their first message already answers round one, go straight to the second reply.
 
 ## Step 1. Ask
 
@@ -143,7 +143,8 @@ Size the week to question 10, using the table in `first-week.md`. Someone with f
 - Task dates, the first payment and the first check-in carry a weekday and a date. The month a card clears is a month and a year.
 - The first payment is the day after the next payday. If that falls in the current month, the plan starts this month.
 - In the second reply, before you know the payday, count the first payment as next month and say so.
-- The monthly check-in is about a week after the payment day.
+- The monthly check-in is about a week after the payment day. If cards are paid on different days, count from the day after payday.
+- A card paid on its own day early in the following month clears in the month that payment is made. Name that month.
 
 ## Due days
 
@@ -152,6 +153,8 @@ A payment has to reach each card on or before its due day, every month. Count th
 - **1 to 14 days:** fine. Say the day works.
 - **More than 14 days, or the same day:** set that card's payment for three days before its own due day, and say why in one line. The money for it is moved to a separate account or savings pot the day after payday. Do not stop to ask anything.
 - **Due before the first payment:** that card's minimum is paid by hand before its due day. That is one of the three tasks.
+- **Due after the first payment, in the same month:** say in one line that if this month's minimum has already gone out, only the extra is paid this month.
+- **A payment day on a weekend or public holiday:** scheduled payments usually leave on the next business day. The three days before a due day allow for that. If it would leave fewer than two business days, that payment is made by hand, earlier.
 - **Paid weekly or fortnightly:** give each card its own fixed day, three days before its due day. The money for it is moved aside the day after the payday before.
 - **A payment day on the 29th to 31st:** in a shorter month it is the last day of the month.
 
