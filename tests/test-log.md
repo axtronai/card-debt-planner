@@ -302,10 +302,18 @@ Thu 10 Dec 2026, after a review of the conversation flow. No planner was re-run.
 
 | What we saw | What changed | Where | Re-run? |
 |---|---|---|---|
-| The slowest part of the conversation is not the planner. It is the person finding four numbers for each card, and nothing warned them. | The first reply says to allow up to 20 minutes the first time, and where each number is. Its limit is now 180 words. | `rules.md`, `examples.md`, `README.md` | No |
+| The slowest part of the conversation is not the planner. It is the person finding four numbers for each card, and nothing warned them. | The first reply says to allow about 15 minutes, most of it finding card details, and where each number is. Its limit is now 180 words. | `rules.md`, `examples.md`, `README.md` | No |
 | A person without exact figures had to stop and look them up, or the planner had to stop. | Rough figures are accepted. Every date is labelled provisional and confirming them is the first task. | `rules.md` | No |
 
-Looked at and left alone: the second reply counts the first payment as next month until the payday is known, so the plan often moves both dates a month earlier. Asking the payday in round one would remove that, but it changes every example and was not worth an untested change on the last day.
+**Later the same day,** three more flow changes, also not re-run:
+
+| What we saw | What changed | Where | Re-run? |
+|---|---|---|---|
+| The second reply counted the first payment as next month until it knew the payday, so the plan often moved both dates a month earlier. | The next payday is asked in round one. The second reply and the plan now give the same dates. | `rules.md`, `examples.md` | No |
+| The second reply carried the heaviest set of questions. | With the payday moved to round one, round two asks one thing fewer. | `rules.md`, `examples.md` | No |
+| The plan ended on the three tasks and nothing invited the person back. | The plan closes with the date of the first check-in and what to bring. | `rules.md`, `examples.md` | No |
+
+The runs above this point used the earlier question order, where the payday was asked in round two.
 
 ## What this does not prove
 

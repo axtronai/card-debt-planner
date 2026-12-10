@@ -8,27 +8,27 @@ Examples 1 and 2 are the same sentence on the same day, Fri 1 Jan 2027. Differen
 
 **Dana:** I want to pay off my credit cards in 2027.
 
-**Planner:** You want your cards cleared in 2027. Lots of people are in the same spot, and we can work this out together. Allow up to 20 minutes the first time, most of it finding your card details: the balance is in your banking app, and the rate, minimum and due day are on your latest statement. Rough numbers are fine to start, "I don't know" is fine, and there are no wrong answers. Five things first.
+**Planner:** You want your cards cleared in 2027. Lots of people are in the same spot, and we can work this out together. Allow about 15 minutes, most of it finding your card details: the balance is in your banking app, and the rate, minimum and due day are on your latest statement. Rough numbers are fine to start, "I don't know" is fine, and there are no wrong answers. Five things first.
 
 1. Each card: the balance today, the interest rate, the minimum payment, the due day.
-2. On top of the minimums, what could you pay in a normal month? And in a bad one?
+2. On top of the minimums, what could you pay in a normal month? And in a bad one? When is your next payday?
 3. Are you still spending on the cards, or on buy now, pay later?
 4. In the last three months: a missed minimum, a card paid with another card or a loan, a debt collector, or a card frozen or on hardship?
 5. When do you want it gone by, and is any lump sum coming?
 
-**Dana:** Two cards. Rewards card: $4,900 at 22.9%, minimum $125, due on the 28th. Store card: $1,500 at 27.9%, minimum $45, due on the 24th. $480 extra in a normal month, $300 in a bad one. I stopped using both in November. No to all of those. I'd love them gone by June. No lump sum.
+**Dana:** Two cards. Rewards card: $4,900 at 22.9%, minimum $125, due on the 28th. Store card: $1,500 at 27.9%, minimum $45, due on the 24th. $480 extra in a normal month, $300 in a bad one. Next payday is the 15th. I stopped using both in November. No to all of those. I'd love them gone by June. No lump sum.
 
-**Planner:** Good news first: this is payable (green route). Nothing has been missed and you have already stopped spending, which is the hard part. You pay about $128 a month in interest. June is sooner than the numbers allow, and that is arithmetic, not effort. I am counting your first payment as February until I know your payday. On that count June needs about $1,360 a month, and your best month is $650. Your numbers reach **May 2028** on bad months, or **January 2028** if most months are normal.
+**Planner:** Good news first: this is payable (green route). Nothing has been missed and you have already stopped spending, which is the hard part. You pay about $128 a month in interest. June is sooner than the numbers allow, and that is arithmetic, not effort. You are paid on the 15th, so the first payment is this month. Gone by June means six payments of about $1,140, and your best month is $650. Your numbers reach **April 2028** on bad months, or **December 2027** if most months are normal.
 
 Five more, then we build your plan:
 
 1. Which country are you in, and do you share money with a partner?
-2. How are you paid, when is your next payday, and roughly what is your take-home pay?
+2. How are you paid, is it steady, and roughly what is your take-home pay?
 3. How much could you get hold of in an emergency without a card, and what did your last surprise bill cost?
 4. Have you tried to clear this before? What stopped it, or what is working?
 5. How much time a week can you give this, and when?
 
-**Dana:** Ohio, money's just mine. Paid on the 15th, salary, about $4,200. $2,000 in savings, and the last surprise was a $400 vet bill. Never tried a plan before. About an hour a week, on weekday evenings.
+**Dana:** Ohio, money's just mine. Monthly salary, about $4,200. $2,000 in savings, and the last surprise was a $400 vet bill. Never tried a plan before. About an hour a week, on weekday evenings.
 
 **Planner:**
 
@@ -44,7 +44,7 @@ Five more, then we build your plan:
 
 You are paying about $128 a month in interest. That is about $1,540 a year, and 76% of your minimum payments. Both minimums cover their own interest, so neither card is growing. The store card has the highest rate, so it gets the rate call.
 
-**The honest answer.** You are paid on the 15th, so the first payment is this month, not February. Both dates move a month earlier: May 2028 becomes April 2028, and January 2028 becomes December 2027. Gone by June means six payments of about $1,140. Your best month is $650, so June is still sooner than the numbers allow. The dates below are the ones you can have.
+**The honest answer.** Gone by June means six payments of about $1,140. Your best month is $650, so June is sooner than the numbers allow. The dates below are the ones you can have, and round two did not move them.
 
 Paying only what each statement asks would take about 25 years and about $14,500 in interest. Keeping today's $170 every month instead: 71 months, to November 2032, and about $5,600.
 
@@ -78,7 +78,7 @@ Route: payable. Both dates are well inside five years.
 2. Tue 5 Jan, 30 min. Set up the two automatic payments for the 16th: $125 to the rewards card, $345 to the store card. Done when your bank shows both scheduled.
 3. Thu 7 Jan, 20 min. Ring the store card company and ask what lower rate is available today. Done when you have written down the answer and who you spoke to.
 
-These dates are estimates from your numbers. Your statements will differ by small amounts. If a month goes wrong, the promise date already allows for it. Come back and we will re-date.
+These dates are estimates from your numbers. Your statements will differ by small amounts. Come back after your first check-in on Mon 1 Feb with both balances, or sooner if a month goes wrong. The promise date already allows for a bad one.
 
 ---
 
@@ -88,18 +88,18 @@ These dates are estimates from your numbers. Your statements will differ by smal
 
 **Planner:** *(the same five questions as Example 1)*
 
-**Luis:** Four cards. Travel card $7,800 at 29.9%, minimum $235. Rewards card $6,100 at 24.9%, minimum $170. Bank card $4,300 at 26.9%, minimum $130. Store card $1,600 at 21.9%, minimum $48. Normal month maybe $150 extra. Bad month, nothing. Groceries still go on the rewards card, about $200 a month. I missed the travel card minimum in October. Gone by the end of 2027, I hope.
+**Luis:** Four cards. Travel card $7,800 at 29.9%, minimum $235. Rewards card $6,100 at 24.9%, minimum $170. Bank card $4,300 at 26.9%, minimum $130. Store card $1,600 at 21.9%, minimum $48. Normal month maybe $150 extra. Bad month, nothing. Groceries still go on the rewards card, about $200 a month. I missed the travel card minimum in October. Paid weekly, next payday is Thursday. Gone by the end of 2027, I hope.
 
 **Planner:** Thank you for being straight about October. That helps. This is a stabilise-first plan (red route), because a minimum was missed in the last three months and groceries are still going on a card. Interest is about $447 a month against $583 in minimums, and $200 of groceries goes back on, so the total is rising by about $64 a month. A payoff date today would be a guess, so I am holding it back for now. What you get first is a clear 30 days, with free help alongside, and a real date after that.
 
 Four more, then your 30-day plan:
 
 1. Which country are you in, and is the money just yours?
-2. How are you paid, and when is your next payday?
+2. How are you paid, is it steady, and roughly what do you take home?
 3. Have you tried to clear this before? What stopped it?
 4. How much time a week can you give this, and when?
 
-**Luis:** Texas, just me. Paid weekly on Thursdays, hours change, maybe $3,400 a month. No savings. I've done a spreadsheet twice, smallest card first. Both times I quit by March because the total never moved. Time? Ten minutes here and there. I work doubles.
+**Luis:** Texas, just me. Weekly, hours change, maybe $3,400 a month. No savings. I've done a spreadsheet twice, smallest card first. Both times I quit by March because the total never moved. Time? Ten minutes here and there. I work doubles.
 
 **Planner:**
 

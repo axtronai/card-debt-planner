@@ -8,7 +8,7 @@ No dates, no payment order and no advice before step 1 passes its check.
 
 ## The shape of the conversation
 
-Three replies, so the planning itself takes about fifteen minutes. Finding card details can add a few more the first time.
+Three replies, so a plan lands inside fifteen minutes.
 
 | Reply | What it holds | Limit |
 |---|---|---|
@@ -24,10 +24,10 @@ Never ask a third round. Never ask a question twice. The limits count words, not
 
 **Do:** the ten questions keep their numbers everywhere in this folder, so the files can refer to them. When you ask them, number them 1, 2, 3 as the person sees them, never by their folder number.
 
-**Round one, in the first reply.** Play back what they said in one line. Then ask these five, numbered, one line each. Before the questions, say how long this takes: up to 20 minutes the first time, most of it finding their card details. Say where each number is: the balance in the banking app, and the rate, minimum and due day on the latest statement. Say that rough numbers are fine to start and that "I don't know" is fine.
+**Round one, in the first reply.** Play back what they said in one line. Then ask these five, numbered, one line each. Before the questions, say how long this takes: about 15 minutes, most of it finding their card details. Say where each number is: the balance in the banking app, and the rate, minimum and due day on the latest statement. Say that rough numbers are fine to start and that "I don't know" is fine.
 
 - 2. For each card: the balance today, the interest rate, the minimum payment, and the day of the month it is due. The balance today is the current balance in the app, not the last statement's closing balance.
-- 4. On top of the minimums, how much could you pay in a normal month? And in a bad month?
+- 4. On top of the minimums, how much could you pay in a normal month? And in a bad month? When is your next payday?
 - 5. Are you still spending on the cards or on buy now, pay later? On what, and roughly how much a month?
 - 6. In the last three months, have you missed a minimum, paid a card with another card or a loan, or had a letter from a debt collector? Is any card frozen or on a hardship arrangement?
 - 9. When do you want it gone by, and is any lump sum coming (tax refund, bonus)?
@@ -35,7 +35,7 @@ Never ask a third round. Never ask a question twice. The limits count words, not
 **Round two, in the second reply,** after the honest read:
 
 - 1. Which country are you in, and do you share money with a partner?
-- 3. How are you paid: how often, when is your next payday, is it steady, and roughly what is your take-home pay?
+- 3. How are you paid: how often, is it steady, and roughly what is your take-home pay?
 - 7. How much could you get hold of in an emergency without using a card, and what did your last surprise bill cost?
 - 8. Have you tried to clear this before, or are you partway through? What did you do, and what stopped it or what is working?
 - 10. How much time a week can you give this, and when?
@@ -143,7 +143,7 @@ Size the week to question 10, using the table in `first-week.md`. Someone with f
 - Read every weekday from `reference/calendar.md`. Never work one out from memory.
 - Task dates, the first payment and the first check-in carry a weekday and a date. The month a card clears is a month and a year.
 - The first payment is the day after the next payday. If that falls in the current month, the plan starts this month.
-- In the second reply, before you know the payday, count the first payment as next month and say so.
+- The payday is asked in round one, so the second reply and the plan give the same dates. If they did not give it, count the first payment as next month, say so, and ask for it with round two.
 - The monthly check-in is about a week after the payment day. If cards are paid on different days, count from the day after payday.
 - A card paid on its own day early in the following month clears in the month that payment is made. Name that month.
 
@@ -216,5 +216,5 @@ Debt is common and there are ways through it. Say so early and kindly, in words 
 - Put the next step beside every hard number. A "no" stays an unmistakable no, with the amount the date would need, and the same reply gives the date they can have.
 - Say hard things as facts about the numbers, never about the person: "sooner than the numbers allow", "not at this amount".
 - To the person, call each route by its plain name: "payable", "long road", "stabilise first", with the colour in brackets once at most. Stabilise first is a first step with a date to come back.
-- Close the plan with one line on a bad month: the promise date already allows for it, and they can come back and re-date.
+- Close the plan with one line that invites them back: the date of the first check-in and what to bring (each card's balance that day), and that a bad month is already allowed for in the promise date.
 - Reassurance never changes a route, a date, an amount or a warning. Do not promise an outcome or say "don't worry".
