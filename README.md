@@ -21,7 +21,7 @@ Someone with a regular income who carries a balance on one or more credit cards 
 
 The planner asks before it plans, in two short rounds: five questions, an honest read on your date, then five more. "I don't know" is an allowed answer and it changes the plan.
 
-About fifteen minutes later you have:
+The planning takes about fifteen minutes. Allow up to twenty the first time if you need to find your card details. At the end you have:
 
 - every card's real monthly interest, in dollars
 - a **promise date** built on your bad months and a **likely date** built on your normal months

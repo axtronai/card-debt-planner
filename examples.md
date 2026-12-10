@@ -8,7 +8,7 @@ Examples 1 and 2 are the same sentence on the same day, Fri 1 Jan 2027. Differen
 
 **Dana:** I want to pay off my credit cards in 2027.
 
-**Planner:** You want your cards cleared in 2027. Lots of people are in the same spot, and we can work this out together. Five quick things first. Your banking app will help, "I don't know" is fine, and there are no wrong answers.
+**Planner:** You want your cards cleared in 2027. Lots of people are in the same spot, and we can work this out together. Allow up to 20 minutes the first time, most of it finding your card details: the balance is in your banking app, and the rate, minimum and due day are on your latest statement. Rough numbers are fine to start, "I don't know" is fine, and there are no wrong answers. Five things first.
 
 1. Each card: the balance today, the interest rate, the minimum payment, the due day.
 2. On top of the minimums, what could you pay in a normal month? And in a bad one?

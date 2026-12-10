@@ -296,6 +296,17 @@ Thu 10 Dec 2026. No planner was re-run after these changes.
 | Plans cut the rate-call outline to fit 700 words, and a first reply was over 140 counting list numbers. | List numbers do not count. A long plan shortens "What moves the date" and "Designed out" first, and never cuts a date, an amount, the rate-call questions or a task. | `rules.md` | No |
 | The check-in day when cards are paid on different days. | Count from the day after payday. | `rules.md` | No |
 
+## Tenth change: the first reply says how long this takes
+
+Thu 10 Dec 2026, after a review of the conversation flow. No planner was re-run.
+
+| What we saw | What changed | Where | Re-run? |
+|---|---|---|---|
+| The slowest part of the conversation is not the planner. It is the person finding four numbers for each card, and nothing warned them. | The first reply says to allow up to 20 minutes the first time, and where each number is. Its limit is now 180 words. | `rules.md`, `examples.md`, `README.md` | No |
+| A person without exact figures had to stop and look them up, or the planner had to stop. | Rough figures are accepted. Every date is labelled provisional and confirming them is the first task. | `rules.md` | No |
+
+Looked at and left alone: the second reply counts the first payment as next month until the payday is known, so the plan often moves both dates a month earlier. Asking the payday in round one would remove that, but it changes every example and was not worth an untested change on the last day.
+
 ## What this does not prove
 
 - Twenty-two runs, one model, two days.

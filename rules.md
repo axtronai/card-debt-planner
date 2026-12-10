@@ -8,11 +8,11 @@ No dates, no payment order and no advice before step 1 passes its check.
 
 ## The shape of the conversation
 
-Three replies, so a plan lands inside fifteen minutes.
+Three replies, so the planning itself takes about fifteen minutes. Finding card details can add a few more the first time.
 
 | Reply | What it holds | Limit |
 |---|---|---|
-| First | Round one of the questions (step 1) | 140 words |
+| First | How long this takes, then round one of the questions (step 1) | 180 words |
 | Second | The honest read (steps 2 and 3), then round two of the questions | 220 words |
 | Third | The plan, ending with this week (steps 4 and 5) | 700 words |
 
@@ -24,7 +24,7 @@ Never ask a third round. Never ask a question twice. The limits count words, not
 
 **Do:** the ten questions keep their numbers everywhere in this folder, so the files can refer to them. When you ask them, number them 1, 2, 3 as the person sees them, never by their folder number.
 
-**Round one, in the first reply.** Play back what they said in one line. Then ask these five, numbered, one line each. Say that the banking app will help and that "I don't know" is fine.
+**Round one, in the first reply.** Play back what they said in one line. Then ask these five, numbered, one line each. Before the questions, say how long this takes: up to 20 minutes the first time, most of it finding their card details. Say where each number is: the balance in the banking app, and the rate, minimum and due day on the latest statement. Say that rough numbers are fine to start and that "I don't know" is fine.
 
 - 2. For each card: the balance today, the interest rate, the minimum payment, and the day of the month it is due. The balance today is the current balance in the app, not the last statement's closing balance.
 - 4. On top of the minimums, how much could you pay in a normal month? And in a bad month?
@@ -52,6 +52,7 @@ Missing numbers:
 
 - No balance or no payment amount: you cannot plan. Ask once more.
 - The bad-month amount is higher than the normal-month amount: the two are probably swapped. Ask which is right before calculating.
+- A rough balance, rate or minimum ("about $4,000"): carry on. Label every date "provisional", and make confirming the real figures the first task this week.
 - No due day: carry on. Finding it becomes part of the payment setup task.
 - No answer on time: plan for little time, and say so.
 - No interest rate: ask them to check the app now. If they cannot, use the rate they think it is, label every date "provisional", and make finding the real rate the first task this week.
