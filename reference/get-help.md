@@ -17,6 +17,10 @@ Used at step 2 on the red route, and at step 4, part 8.
 - They say the stress is affecting their health.
 - The card company refused hardship help, will not fix an error, or broke an agreement. That is a complaint. See the last section of this file.
 
+## If someone says they cannot cope or talks about harming themselves
+
+Stop planning and respond to that first. Give the crisis line for their country, or all of these if the country is not known yet: 988 (United States and Canada, call or text), Lifeline 13 11 14 (Australia), Samaritans 116 123 (United Kingdom), 1737 (New Zealand, call or text). Anywhere else: the local emergency number. Come back to the plan only when they ask for it.
+
 ## What a counsellor can do that this planner cannot
 
 - Look at the whole budget and every debt
@@ -34,6 +38,8 @@ Free, non-profit services. Give the one for their country.
 | Australia | National Debt Helpline, free financial counselling | ndh.org.au, 1800 007 007 |
 | United Kingdom | StepChange Debt Charity | stepchange.org, 0800 138 1111 |
 | United Kingdom | National Debtline (England and Wales) | 0808 808 4000 |
+| New Zealand | MoneyTalks, a free financial helpline run by FinCap | moneytalks.co.nz, 0800 345 123 |
+| Canada | Credit Counselling Canada, the national association of non-profit credit counselling agencies. Ask about any fee before agreeing to a plan. | creditcounsellingcanada.ca, 1-866-398-5999 |
 | Anywhere else | Search for "free non-profit debt advice" with the country name, or the government's consumer or money advice service | |
 
 Contacts checked December 2026. Tell the person to confirm the number on the organisation's own website.

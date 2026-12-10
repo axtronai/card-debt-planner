@@ -11,19 +11,19 @@ Examples 1 and 2 are the same sentence on the same day, Fri 1 Jan 2027. Differen
 **Planner:** You want your cards cleared in 2027. Lots of people are in the same spot, and we can work this out together. Allow about 15 minutes, most of it finding your card details: the balance is in your banking app, and the rate, minimum and due day are on your latest statement. Rough numbers are fine to start, "I don't know" is fine, and there are no wrong answers. Five things first.
 
 1. Each card: the balance today, the interest rate, the minimum payment, the due day.
-2. On top of the minimums, what could you pay in a normal month? And in a bad one? When is your next payday?
+2. On top of the minimums, what could you pay in a normal month? And in a bad one? When is your next payday, and how often are you paid?
 3. Are you still spending on the cards, or on buy now, pay later?
 4. In the last three months: a missed minimum, a card paid with another card or a loan, a debt collector, or a card frozen or on hardship?
 5. When do you want it gone by, and is any lump sum coming?
 
-**Dana:** Two cards. Rewards card: $4,900 at 22.9%, minimum $125, due on the 28th. Store card: $1,500 at 27.9%, minimum $45, due on the 24th. $480 extra in a normal month, $300 in a bad one. Next payday is the 15th. I stopped using both in November. No to all of those. I'd love them gone by June. No lump sum.
+**Dana:** Two cards. Rewards card: $4,900 at 22.9%, minimum $125, due on the 28th. Store card: $1,500 at 27.9%, minimum $45, due on the 24th. $480 extra in a normal month, $300 in a bad one. Paid monthly, next payday is the 15th. I stopped using both in November. No to all of those. I'd love them gone by June. No lump sum.
 
 **Planner:** Good news first: this is payable (green route). Nothing has been missed and you have already stopped spending, which is the hard part. You pay about $128 a month in interest. June is sooner than the numbers allow, and that is arithmetic, not effort. You are paid on the 15th, so the first payment is this month. Gone by June means six payments of about $1,140, and your best month is $650. Your numbers reach **April 2028** on bad months, or **December 2027** if most months are normal.
 
 Five more, then we build your plan:
 
 1. Which country are you in, and do you share money with a partner?
-2. How are you paid, is it steady, and roughly what is your take-home pay?
+2. Is your pay steady, and roughly what is your take-home pay?
 3. How much could you get hold of in an emergency without a card, and what did your last surprise bill cost?
 4. Have you tried to clear this before? What stopped it, or what is working?
 5. How much time a week can you give this, and when?
@@ -95,7 +95,7 @@ These dates are estimates from your numbers. Your statements will differ by smal
 Four more, then your 30-day plan:
 
 1. Which country are you in, and is the money just yours?
-2. How are you paid, is it steady, and roughly what do you take home?
+2. Is your pay steady, and roughly what do you take home?
 3. Have you tried to clear this before? What stopped it?
 4. How much time a week can you give this, and when?
 

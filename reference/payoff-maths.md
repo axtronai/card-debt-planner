@@ -37,7 +37,7 @@ def payoff(cards, total, order):
         for c in cs:
             on_offer = "promo_end" in c and month <= c["promo_end"]
             c["rate"] = c["apr"] if on_offer or "promo_end" not in c else c["apr_after"]
-            c["first"] = on_offer and c.get("deferred", False)
+            c["first"] = c.get("deferred", False)  # a charged-back offer card stays the target until it is cleared
             if c["bal"] > 0:
                 i = c["bal"] * c["rate"] / 12
                 c["bal"] += i
@@ -50,11 +50,12 @@ def payoff(cards, total, order):
                 left -= p
         live = [c for c in cs if c["bal"] > 0.005]
         # frozen cards go last: they get extra only once every other card is cleared
-        # a deferred-interest offer goes first until its end month
+        # a deferred-interest offer goes first until it is cleared
         if order == "avalanche":
             live.sort(key=lambda c: (c.get("frozen", False), not c["first"], -c["rate"]))
         else:
-            live.sort(key=lambda c: (c.get("frozen", False), not c["first"], c["bal"]))
+            # a 0% card waits while another card is charging interest
+            live.sort(key=lambda c: (c.get("frozen", False), not c["first"], c["rate"] == 0, c["bal"]))
         for c in live:
             p = min(left, c["bal"])
             c["bal"] -= p
@@ -130,7 +131,7 @@ If the plan builds a buffer, work out the months it takes: the gap divided by th
 
 There are two versions. The plan gives both in one line.
 
-**What each statement asks.** A card's minimum is a share of the balance, so it shrinks as the balance shrinks. Take each card's share from its own numbers: today's minimum divided by today's balance. Each month the card gets that share of its balance, and never less than $25 or today's minimum, whichever is smaller. No payment moves from one card to another. Once an offer rate ends, count that card's minimum as at least the month's interest plus 1% of the balance. This is the slow road, often twenty years or more.
+**What each statement asks.** A card's minimum is a share of the balance, so it shrinks as the balance shrinks. Take each card's share from its own numbers: today's minimum divided by today's balance. Each month the card gets that share of its balance, and never less than $25 or today's minimum, whichever is smaller. No payment moves from one card to another. Once an offer rate ends, count that card's minimum as at least the month's interest plus 1% of the balance. This is the slow road, often twenty years or more. When a card's minimum share is close to its monthly rate, such as 2% of the balance against a 21% rate, it can run past fifty years. That is the method working, not an error. Say any result over 40 years as "more than 40 years", with the interest figure beside it.
 
 **Today's minimums kept as a fixed amount.** Run the method with the total set to today's minimums and no extra. This asks for nothing more than they pay now, and it is far quicker. For someone with little or no extra, it is the first lever.
 
@@ -154,6 +155,8 @@ def statement_minimums(cards):
         months = max(months, m)
     return months, round(interest)
 ```
+
+If either function returns nothing (`None`), that version never clears: say "never".
 
 Say it like this: "Paying only what each statement asks: about 25 years and about $14,500 in interest. Keeping today's $170 every month instead: 71 months and about $5,600." If either one never clears, say "never" for that one.
 
@@ -209,9 +212,13 @@ So the planner always runs both and shows the difference in money and months. No
 
 Start with smallest balance first. It matches the research above.
 
+A card at 0% on an offer that is not charged back is not the smallest-first target while another card is charging interest. It gets its minimum until the others are cleared or its offer ends.
+
+Ties: when two cards have the same balance, the higher rate goes first. When two have the same rate, the smaller balance goes first. The same on both: the order the person gave them.
+
 Switch to highest rate first if any of these is true:
 
-- Smallest first costs more than 5% of the total debt in extra interest, or takes more than three months longer.
+- Smallest first costs more than 5% of the total debt in extra interest, or takes more than three months longer. Run this test on the promise schedule. If the bad-month extra is $0, the two orders give the same promise schedule, so run all three tests on the likely schedule instead.
 - The person says they want the cheapest route and have not quit a plan before.
 - On the promise schedule, smallest first does not clear its first card at least six months sooner than highest rate first would. Then there is no early win to buy.
 
