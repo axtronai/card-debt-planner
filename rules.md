@@ -142,7 +142,7 @@ Size the week to question 10, using the table in `first-week.md`. Someone with f
 - Today's date comes from your context. If you do not have it, ask once.
 - Read every weekday from `reference/calendar.md`. Never work one out from memory.
 - Task dates, the first payment and the first check-in carry a weekday and a date. The month a card clears is a month and a year.
-- The first payment is the day after the next payday. If that falls in the current month, the plan starts this month.
+- The first payment is the day after the next payday. If that falls in the current month, the plan starts this month. Someone paid weekly or fortnightly has a fixed day for each card instead (see "Due days"): their first payment is the first of those days after the next payday.
 - The payday is asked in round one, so the second reply and the plan give the same dates. If they did not give it, count the first payment as next month, say so, and ask for it with round two.
 - The monthly check-in is about a week after the payment day. If cards are paid on different days, count from the day after payday.
 - A card paid on its own day early in the following month clears in the month that payment is made. Name that month.

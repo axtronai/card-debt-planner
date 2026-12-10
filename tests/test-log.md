@@ -315,6 +315,17 @@ Thu 10 Dec 2026, after a review of the conversation flow. No planner was re-run.
 
 The runs above this point used the earlier question order, where the payday was asked in round two.
 
+## Eleventh change: one more run, in a chat
+
+Thu 10 Dec 2026. One run in a Claude chat that read the folder from this repository, with code. Not a claude.ai project, and not counted in the twenty-two. No planner was re-run after these changes.
+
+The person: three cards, $12,450 in total. One on a 0% offer to June 2027, not charged back. Paid fortnightly, $150 extra in a bad month and $450 in a normal one, a $1,200 refund due in August 2027, and a target of December 2027. Green route. Promise date April 2030, likely date June 2028.
+
+| What we saw | What changed | Where | Re-run? |
+|---|---|---|---|
+| Paying only what each statement asks came out at 690 months, about 57 years. The method was followed, but the file said "often twenty years or more" and nothing said a figure that large was expected. | The file says when the figure runs past fifty years and why. A result over 40 years is said as "more than 40 years", with the interest figure. | `payoff-maths.md` | No |
+| "The first payment is the day after the next payday" gave Thursday 17 December. The fortnightly rule gave each card its own day, the first on Friday 18 December. | For weekly or fortnightly pay, the first payment is the first card day after the next payday. | `rules.md` | No |
+
 ## What this does not prove
 
 - Twenty-two runs, one model, two days.

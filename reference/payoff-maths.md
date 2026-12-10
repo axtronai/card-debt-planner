@@ -130,7 +130,7 @@ If the plan builds a buffer, work out the months it takes: the gap divided by th
 
 There are two versions. The plan gives both in one line.
 
-**What each statement asks.** A card's minimum is a share of the balance, so it shrinks as the balance shrinks. Take each card's share from its own numbers: today's minimum divided by today's balance. Each month the card gets that share of its balance, and never less than $25 or today's minimum, whichever is smaller. No payment moves from one card to another. Once an offer rate ends, count that card's minimum as at least the month's interest plus 1% of the balance. This is the slow road, often twenty years or more.
+**What each statement asks.** A card's minimum is a share of the balance, so it shrinks as the balance shrinks. Take each card's share from its own numbers: today's minimum divided by today's balance. Each month the card gets that share of its balance, and never less than $25 or today's minimum, whichever is smaller. No payment moves from one card to another. Once an offer rate ends, count that card's minimum as at least the month's interest plus 1% of the balance. This is the slow road, often twenty years or more. When a card's minimum share is close to its monthly rate, such as 2% of the balance against a 21% rate, it can run past fifty years. That is the method working, not an error. Say any result over 40 years as "more than 40 years", with the interest figure beside it.
 
 **Today's minimums kept as a fixed amount.** Run the method with the total set to today's minimums and no extra. This asks for nothing more than they pay now, and it is far quicker. For someone with little or no extra, it is the first lever.
 
